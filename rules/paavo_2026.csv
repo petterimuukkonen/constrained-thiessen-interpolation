@@ -1,0 +1,117 @@
+field,rule,weight_field,note
+id,ignore,,identifier or metadata
+postinumeroalue,ignore,,identifier or metadata
+postinumer,ignore,,identifier or metadata
+nimi,ignore,,identifier or metadata
+namn,ignore,,identifier or metadata
+euref_x,ignore,,identifier or metadata
+euref_y,ignore,,identifier or metadata
+pinta_ala,ignore,,identifier or metadata
+vuosi,ignore,,identifier or metadata
+kunta,ignore,,identifier or metadata
+objectid,ignore,,identifier or metadata
+gml_id,ignore,,identifier or metadata
+he_vakiy,sum,,count or additive total
+he_naiset,sum,,count or additive total
+he_miehet,sum,,count or additive total
+he_kika,weighted_mean,he_vakiy,mean weighted by its base count
+he_0_2,sum,,count or additive total
+he_3_6,sum,,count or additive total
+he_7_12,sum,,count or additive total
+he_13_15,sum,,count or additive total
+he_16_17,sum,,count or additive total
+he_18_19,sum,,count or additive total
+he_20_24,sum,,count or additive total
+he_25_29,sum,,count or additive total
+he_30_34,sum,,count or additive total
+he_35_39,sum,,count or additive total
+he_40_44,sum,,count or additive total
+he_45_49,sum,,count or additive total
+he_50_54,sum,,count or additive total
+he_55_59,sum,,count or additive total
+he_60_64,sum,,count or additive total
+he_65_69,sum,,count or additive total
+he_70_74,sum,,count or additive total
+he_75_79,sum,,count or additive total
+he_80_84,sum,,count or additive total
+he_85_,sum,,count or additive total
+ko_ika18y,sum,,count or additive total
+ko_perus,sum,,count or additive total
+ko_koul,sum,,count or additive total
+ko_yliop,sum,,count or additive total
+ko_ammat,sum,,count or additive total
+ko_al_kork,sum,,count or additive total
+ko_yl_kork,sum,,count or additive total
+hr_tuy,sum,,count or additive total
+hr_ktu,weighted_mean,hr_tuy,mean weighted by its base count
+hr_mtu,weighted_mean,hr_tuy,median-based contextual indicator (weighted mean of source medians)
+hr_pi_tul,sum,,count or additive total
+hr_ke_tul,sum,,count or additive total
+hr_hy_tul,sum,,count or additive total
+hr_ovy,sum,,count or additive total
+te_taly,sum,,count or additive total
+te_takk,weighted_mean,te_taly,mean weighted by its base count
+te_as_valj,weighted_mean,he_vakiy,weighted by residents as a population proxy
+te_yks,sum,,count or additive total
+te_nuor,sum,,count or additive total
+te_eil_np,sum,,count or additive total
+te_laps,sum,,count or additive total
+te_plap,sum,,count or additive total
+te_aklap,sum,,count or additive total
+te_klap,sum,,count or additive total
+te_teini,sum,,count or additive total
+te_yhlap,sum,,count or additive total
+te_aik,sum,,count or additive total
+te_elak,sum,,count or additive total
+te_omis_as,sum,,count or additive total
+te_vuok_as,sum,,count or additive total
+te_muu_as,sum,,count or additive total
+tr_kuty,sum,,count or additive total
+tr_ktu,weighted_mean,tr_kuty,mean weighted by its base count
+tr_mtu,weighted_mean,tr_kuty,median-based contextual indicator (weighted mean of source medians)
+tr_pi_tul,sum,,count or additive total
+tr_ke_tul,sum,,count or additive total
+tr_hy_tul,sum,,count or additive total
+tr_ovy,sum,,count or additive total
+ra_ke,sum,,count or additive total
+ra_raky,sum,,count or additive total
+ra_muut,sum,,count or additive total
+ra_asrak,sum,,count or additive total
+ra_asunn,sum,,count or additive total
+ra_as_kpa,weighted_mean,ra_asunn,mean weighted by its base count
+ra_pt_as,sum,,count or additive total
+ra_kt_as,sum,,count or additive total
+ra_muu_as,sum,,count or additive total
+tp_tyopy,sum,,count or additive total
+tp_alku_a,sum,,count or additive total
+tp_jalo_bf,sum,,count or additive total
+tp_palv_gu,sum,,count or additive total
+tp_a_maat,sum,,count or additive total
+tp_b_kaiv,sum,,count or additive total
+tp_c_teol,sum,,count or additive total
+tp_d_ener,sum,,count or additive total
+tp_e_vesi,sum,,count or additive total
+tp_f_rake,sum,,count or additive total
+tp_g_kaup,sum,,count or additive total
+tp_h_kulj,sum,,count or additive total
+tp_i_majo,sum,,count or additive total
+tp_j_info,sum,,count or additive total
+tp_k_raho,sum,,count or additive total
+tp_l_kiin,sum,,count or additive total
+tp_m_erik,sum,,count or additive total
+tp_n_hall,sum,,count or additive total
+tp_o_julk,sum,,count or additive total
+tp_p_koul,sum,,count or additive total
+tp_q_terv,sum,,count or additive total
+tp_r_taid,sum,,count or additive total
+tp_s_muup,sum,,count or additive total
+tp_t_koti,sum,,count or additive total
+tp_u_kans,sum,,count or additive total
+tp_x_tunt,sum,,count or additive total
+pt_vakiy,sum,,count or additive total
+pt_tyoll,sum,,count or additive total
+pt_tyott,sum,,count or additive total
+pt_0_14,sum,,count or additive total
+pt_opisk,sum,,count or additive total
+pt_elakel,sum,,count or additive total
+pt_muut,sum,,count or additive total
